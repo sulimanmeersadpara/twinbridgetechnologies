@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" fill="none" role="img" aria-labelledby="t d">
+<title id="t">Marketing solutions plate</title>
+<desc id="d">A megaphone broadcasts three widening message rings toward three audience profile cards, with a value proposition note in the corner.</desc>
+<defs>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" stroke="#0B2160" stroke-opacity=".055" stroke-width="1"/>
+  </pattern>
+  <radialGradient id="disc" cx="50%" cy="48%" r="52%">
+    <stop offset="0%" stop-color="#2563FF" stop-opacity=".30"/>
+    <stop offset="62%" stop-color="#2563FF" stop-opacity=".07"/>
+    <stop offset="100%" stop-color="#2563FF" stop-opacity="0"/>
+  </radialGradient>
+  <ellipse id="shadow-proxy" cx="0" cy="0" rx="1" ry="1"/>
+  <marker id="ah" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0 0L10 5L0 10z" fill="#0B2160"/>
+  </marker>
+  <marker id="ah-ember" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0 0L10 5L0 10z" fill="#2563FF"/>
+  </marker>
+  <marker id="ah-paper" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0 0L10 5L0 10z" fill="#E9F0FF"/>
+  </marker>
+</defs>
+<rect width="800" height="600" fill="#FFFFFF"/>
+<rect width="800" height="600" fill="url(#grid)"/>
+<circle cx="400" cy="298" r="236" fill="url(#disc)"/>
+<ellipse cx="400" cy="512" rx="212" ry="15" fill="#0B2160" fill-opacity=".07"/>
+
+<!-- broadcast rings -->
+<path d="M485.2 221.1 A112 112 0 0 1 485.2 370.9" stroke="#2563FF" stroke-width="5" stroke-linecap="round"/>
+<path d="M519.4 190.3 A158 158 0 0 1 519.4 401.7" stroke="#0B2160" stroke-width="4" stroke-linecap="round" stroke-opacity=".85"/>
+<path d="M553.6 159.5 A204 204 0 0 1 553.6 432.5" stroke="#0B2160" stroke-width="3" stroke-linecap="round" stroke-opacity=".3"/>
+
+<!-- megaphone -->
+<g transform="translate(316 302) rotate(-16)">
+  <path d="M-36 58L6 58L14 122Q14 136 0 136L-24 136Q-36 136 -36 122Z" fill="#0B2160"/>
+  <path d="M-16 84V112M-2 84V112" stroke="#E9F0FF" stroke-opacity=".28" stroke-width="4" stroke-linecap="round"/>
+  <rect x="-172" y="-52" width="66" height="104" rx="20" fill="#0B2160"/>
+  <path d="M-118 -50L62 -98L62 98L-118 50Z" fill="#0B2160"/>
+  <path d="M-116 -32L56 -70L56 -48L-116 -6Z" fill="#1E4BC0"/>
+  <path d="M-12 -74.5L20 -87.3L20 87.3L-12 74.5Z" fill="#2563FF"/>
+  <ellipse cx="64" cy="0" rx="25" ry="99" fill="#2563FF" stroke="#0B2160" stroke-width="3"/>
+  <ellipse cx="70" cy="0" rx="8" ry="74" fill="#0B2160" fill-opacity=".3"/>
+  <path d="M-150 -20H-128" stroke="#E9F0FF" stroke-opacity=".35" stroke-width="4" stroke-linecap="round"/>
+</g>
+
+<!-- audience profiles -->
+
+<g transform="rotate(-7 635 188)">
+  <rect x="580" y="158" width="122" height="76" rx="16" fill="#0B2160" fill-opacity=".1"/>
+  <rect x="574" y="150" width="122" height="76" rx="16" fill="#FFFFFF" stroke="#0B2160" stroke-width="2" />
+  <circle cx="602" cy="180" r="12" fill="#9AD8FF" stroke="#0B2160" stroke-width="2"/>
+  <rect x="624" y="168" width="56" height="6" rx="3.0" fill="#0B2160" fill-opacity="0.47"/><rect x="624" y="181" width="38" height="6" rx="3.0" fill="#0B2160" fill-opacity="0.22"/>
+  <rect x="590" y="204" width="90" height="6" rx="3" fill="#0B2160" fill-opacity=".1"/>
+</g>
+
+<g transform="rotate(0 657 300)">
+  <rect x="602" y="270" width="122" height="76" rx="16" fill="#0B2160" fill-opacity=".1"/>
+  <rect x="596" y="262" width="122" height="76" rx="16" fill="#FFFFFF" stroke="#0B2160" stroke-width="2" />
+  <circle cx="624" cy="292" r="12" fill="#2563FF" stroke="#0B2160" stroke-width="2"/>
+  <rect x="646" y="280" width="56" height="6" rx="3.0" fill="#0B2160" fill-opacity="0.47"/><rect x="646" y="293" width="38" height="6" rx="3.0" fill="#0B2160" fill-opacity="0.22"/>
+  <rect x="612" y="316" width="90" height="6" rx="3" fill="#0B2160" fill-opacity=".1"/>
+</g>
+
+<g transform="rotate(7 635 412)">
+  <rect x="580" y="382" width="122" height="76" rx="16" fill="#0B2160" fill-opacity=".1"/>
+  <rect x="574" y="374" width="122" height="76" rx="16" fill="#FFFFFF" stroke="#0B2160" stroke-width="2" />
+  <circle cx="602" cy="404" r="12" fill="#0B2160" stroke="#0B2160" stroke-width="2"/>
+  <rect x="624" y="392" width="56" height="6" rx="3.0" fill="#0B2160" fill-opacity="0.47"/><rect x="624" y="405" width="38" height="6" rx="3.0" fill="#0B2160" fill-opacity="0.22"/>
+  <rect x="590" y="428" width="90" height="6" rx="3" fill="#0B2160" fill-opacity=".1"/>
+</g>
+
+<!-- value note -->
+<g transform="rotate(-6 214 444)">
+  <rect x="138" y="404" width="164" height="92" rx="16" fill="#0B2160" fill-opacity=".1"/>
+  <rect x="132" y="397" width="164" height="92" rx="16" fill="#FFFFFF" stroke="#0B2160" stroke-width="2" />
+  <g><rect x="148" y="412" width="64" height="25" rx="12.5" fill="#2563FF" stroke="#0B2160" stroke-width="1.5"/><text x="179.97" y="427.812" font-family="'JetBrains Mono','Courier New',monospace" font-size="9.2" font-weight="500" letter-spacing="1.7" fill="#0B2160" fill-opacity="0.92" text-anchor="middle">VALUE</text></g>
+  <rect x="148" y="452" width="116" height="6" rx="3.0" fill="#0B2160" fill-opacity="0.47"/><rect x="148" y="466" width="78" height="6" rx="3.0" fill="#0B2160" fill-opacity="0.22"/>
+</g>
+
+<!-- accents -->
+<path d="M132 176v20M122 186h20" stroke="#2563FF" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="172" cy="232" r="4" fill="#9AD8FF"/>
+<circle cx="704" cy="482" r="5" fill="#2563FF"/>
+<circle cx="560" cy="500" r="3" fill="#0B2160" fill-opacity=".4"/>
+
+<g>
+  <path d="M26 44V26H44M756 26H774V44M26 556V574H44M774 556V574H756" stroke="#0B2160" stroke-opacity=".38" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="60" y="39" font-family="'JetBrains Mono','Courier New',monospace" font-size="10" font-weight="500" letter-spacing="2.4" fill="#0B2160" fill-opacity="0.5" text-anchor="start">TBT / PLATE 02</text>
+  <text x="740" y="39" font-family="'JetBrains Mono','Courier New',monospace" font-size="10" font-weight="500" letter-spacing="2.4" fill="#0B2160" fill-opacity="0.5" text-anchor="end">TWIN BRIDGE TECHNOLOGIES</text>
+  <path d="M60 562H420" stroke="#0B2160" stroke-opacity=".16" stroke-width="1"/>
+  <text x="60" y="551" font-family="'JetBrains Mono','Courier New',monospace" font-size="9.6" font-weight="500" letter-spacing="2.4" fill="#1846C7" fill-opacity="0.95" text-anchor="start">SERVICE / MARKETING SOLUTIONS</text>
+  <text x="740" y="551" font-family="'JetBrains Mono','Courier New',monospace" font-size="9.6" font-weight="500" letter-spacing="2.4" fill="#0B2160" fill-opacity="0.5" text-anchor="end">FIG. 02</text>
+  <text x="746" y="130" font-family="'Plus Jakarta Sans','Manrope',system-ui,sans-serif" font-size="128" fill="#0B2160" fill-opacity=".05" text-anchor="end">02</text>
+</g>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" fill="none" role="img" aria-labelledby="t d">
+<title id="t">Small and medium-sized businesses plate</title>
+<desc id="d">Three growing building pillars rise from left to right under a curving cable with an arrow, flanked by stacked support blocks and a flag.</desc>
+<defs>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" stroke="#0B2160" stroke-opacity=".055" stroke-width="1"/>
+  </pattern>
+  <radialGradient id="disc" cx="50%" cy="48%" r="52%">
+    <stop offset="0%" stop-color="#2563FF" stop-opacity=".30"/>
+    <stop offset="62%" stop-color="#2563FF" stop-opacity=".07"/>
+    <stop offset="100%" stop-color="#2563FF" stop-opacity="0"/>
+  </radialGradient>
+  <ellipse id="shadow-proxy" cx="0" cy="0" rx="1" ry="1"/>
+  <marker id="ah" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0 0L10 5L0 10z" fill="#0B2160"/>
+  </marker>
+  <marker id="ah-ember" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0 0L10 5L0 10z" fill="#2563FF"/>
+  </marker>
+  <marker id="ah-paper" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0 0L10 5L0 10z" fill="#E9F0FF"/>
+  </marker>
+</defs>
+<rect width="800" height="600" fill="#FFFFFF"/>
+<rect width="800" height="600" fill="url(#grid)"/>
+<circle cx="400" cy="298" r="236" fill="url(#disc)"/>
+<ellipse cx="400" cy="512" rx="212" ry="15" fill="#0B2160" fill-opacity=".07"/>
+
+<circle cx="400" cy="298" r="206" stroke="#0B2160" stroke-opacity=".12" stroke-width="1.2" stroke-dasharray="3 8"/>
+
+<!-- rising cable -->
+<path d="M96 420C190 340 300 232 470 166C540 138 610 130 686 142" stroke="#0B2160" stroke-width="3.6" stroke-linecap="round" marker-end="url(#ah)"/>
+<path d="M96 420C190 340 300 232 470 166C540 138 610 130 686 142" stroke="#2563FF" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 14"/>
+
+<!-- support towers under the cable -->
+<path d="M240 366V350M356 286V262M472 204V186" stroke="#0B2160" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="240" cy="348" r="6" fill="#2563FF" stroke="#0B2160" stroke-width="2"/>
+<circle cx="356" cy="260" r="6" fill="#2563FF" stroke="#0B2160" stroke-width="2"/>
+<circle cx="472" cy="184" r="6" fill="#FFFFFF" stroke="#0B2160" stroke-width="2.4"/>
+
+<rect x="196" y="366" width="88" height="110" rx="10" fill="#1E4BC0"/><rect x="196" y="366" width="88" height="10" rx="5" fill="#E9F0FF" fill-opacity=".25"/><rect x="210" y="392" width="14" height="12" rx="3" fill="SKY" fill-opacity="0.9"/><rect x="232" y="392" width="14" height="12" rx="3" fill="SKY" fill-opacity="0.28"/><rect x="254" y="392" width="14" height="12" rx="3" fill="SKY" fill-opacity="0.28"/><rect x="210" y="418" width="14" height="12" rx="3" fill="SKY" fill-opacity="0.28"/><rect x="232" y="418" width="14" height="12" rx="3" fill="SKY" fill-opacity="0.28"/><rect x="254" y="418" width="14" height="12" rx="3" fill="SKY" fill-opacity="0.28"/><rect x="210" y="444" width="14" height="12" rx="3" fill="SKY" fill-opacity="0.28"/><rect x="232" y="444" width="14" height="12" rx="3" fill="SKY" fill-opacity="0.28"/><rect x="254" y="444" width="14" height="12" rx="3" fill="SKY" fill-opacity="0.9"/><rect x="312" y="286" width="88" height="190" rx="10" fill="#0B2160"/><rect x="312" y="286" width="88" height="10" rx="5" fill="#E9F0FF" fill-opacity=".25"/><rect x="326" y="312" width="14" height="12" rx="3" fill="EMBER" fill-opacity="0.28"/><rect x="348" y="312" width="14" height="12" rx="3" fill="EMBER" fill-opacity="0.28"/><rect x="370" y="312" width="14" height="12" rx="3" fill="EMBER" fill-opacity="0.28"/><rect x="326" y="338" width="14" height="12" rx="3" fill="EMBER" fill-opacity="0.28"/><rect x="348" y="338" width="14" height="12" rx="3" fill="EMBER" fill-opacity="0.28"/><rect x="370" y="338" width="14" height="12" rx="3" fill="EMBER" fill-opacity="0.9"/><rect x="326" y="364" width="14" height="12" rx="3" fill="EMBER" fill-opacity="0.28"/><rect x="348" y="364" width="14" height="12" rx="3" fill="EMBER" fill-opacity="0.9"/><rect x="370" y="364" width="14" height="12" rx="3" fill="EMBER" fill-opacity="0.28"/><rect x="326" y="390" width="14" height="12" rx="3" fill="EMBER" fill-opacity="0.9"/><rect x="348" y="390" width="14" height="12" rx="3" fill="EMBER" fill-opacity="0.28"/><rect x="370" y="390" width="14" height="12" rx="3" fill="EMBER" fill-opacity="0.28"/><rect x="326" y="416" width="14" height="12" rx="3" fill="EMBER" fill-opacity="0.28"/><rect x="348" y="416" width="14" height="12" rx="3" fill="EMBER" fill-opacity="0.28"/><rect x="370" y="416" width="14" height="12" rx="3" fill="EMBER" fill-opacity="0.28"/><rect x="428" y="204" width="88" height="272" rx="10" fill="#2563FF"/><rect x="428" y="204" width="88" height="10" rx="5" fill="#E9F0FF" fill-opacity=".25"/><rect x="442" y="230" width="14" height="12" rx="3" fill="INK" fill-opacity="0.28"/><rect x="464" y="230" width="14" height="12" rx="3" fill="INK" fill-opacity="0.28"/><rect x="486" y="230" width="14" height="12" rx="3" fill="INK" fill-opacity="0.9"/><rect x="442" y="256" width="14" height="12" rx="3" fill="INK" fill-opacity="0.28"/><rect x="464" y="256" width="14" height="12" rx="3" fill="INK" fill-opacity="0.9"/><rect x="486" y="256" width="14" height="12" rx="3" fill="INK" fill-opacity="0.28"/><rect x="442" y="282" width="14" height="12" rx="3" fill="INK" fill-opacity="0.9"/><rect x="464" y="282" width="14" height="12" rx="3" fill="INK" fill-opacity="0.28"/><rect x="486" y="282" width="14" height="12" rx="3" fill="INK" fill-opacity="0.28"/><rect x="442" y="308" width="14" height="12" rx="3" fill="INK" fill-opacity="0.28"/><rect x="464" y="308" width="14" height="12" rx="3" fill="INK" fill-opacity="0.28"/><rect x="486" y="308" width="14" height="12" rx="3" fill="INK" fill-opacity="0.28"/><rect x="442" y="334" width="14" height="12" rx="3" fill="INK" fill-opacity="0.28"/><rect x="464" y="334" width="14" height="12" rx="3" fill="INK" fill-opacity="0.28"/><rect x="486" y="334" width="14" height="12" rx="3" fill="INK" fill-opacity="0.9"/>
+
+<!-- baseline -->
+<path d="M140 476H676" stroke="#0B2160" stroke-opacity=".55" stroke-width="2.4" stroke-linecap="round"/>
+<text x="240" y="502" font-family="'JetBrains Mono','Courier New',monospace" font-size="9" font-weight="500" letter-spacing="2" fill="#0B2160" fill-opacity="0.5" text-anchor="middle">START</text>
+<text x="356" y="502" font-family="'JetBrains Mono','Courier New',monospace" font-size="9" font-weight="500" letter-spacing="2" fill="#0B2160" fill-opacity="0.5" text-anchor="middle">BUILD</text>
+<text x="472" y="502" font-family="'JetBrains Mono','Courier New',monospace" font-size="9" font-weight="500" letter-spacing="2" fill="#1846C7" fill-opacity="0.95" text-anchor="middle">GROW</text>
+
+<!-- support blocks -->
+<g>
+  <rect x="566" y="412" width="104" height="64" rx="14" fill="#9AD8FF" stroke="#0B2160" stroke-width="2.6"/>
+  <rect x="580" y="356" width="104" height="56" rx="14" fill="#FFFFFF" stroke="#0B2160" stroke-width="2.6"/>
+  <rect x="594" y="306" width="76" height="50" rx="14" fill="#2563FF" stroke="#0B2160" stroke-width="2.6"/>
+  <path d="M584 384h72M592 412h56" stroke="#0B2160" stroke-opacity=".25" stroke-width="2" stroke-linecap="round"/>
+</g>
+
+<!-- little flag at top -->
+<path d="M516 204V150" stroke="#0B2160" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M516 152L552 162L516 174Z" fill="#2563FF" stroke="#0B2160" stroke-width="2.2" stroke-linejoin="round"/>
+
+<g><rect x="560" y="240" width="145" height="26" rx="13.0" fill="#0B2160" stroke="#0B2160" stroke-width="1.5"/><text x="632.6800000000001" y="256.24" font-family="'JetBrains Mono','Courier New',monospace" font-size="9" font-weight="500" letter-spacing="1.7" fill="#E9F0FF" fill-opacity="0.92" text-anchor="middle">FLEXIBLE SUPPORT</text></g>
+
+<g fill="#9AD8FF"><circle cx="150" cy="170" r="5"/><circle cx="128" cy="206" r="2.8"/></g>
+<g fill="#2563FF"><circle cx="690" cy="250" r="4.4"/></g>
+
+<g>
+  <path d="M26 44V26H44M756 26H774V44M26 556V574H44M774 556V574H756" stroke="#0B2160" stroke-opacity=".38" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="60" y="39" font-family="'JetBrains Mono','Courier New',monospace" font-size="10" font-weight="500" letter-spacing="2.4" fill="#0B2160" fill-opacity="0.5" text-anchor="start">TBT / PLATE 13</text>
+  <text x="740" y="39" font-family="'JetBrains Mono','Courier New',monospace" font-size="10" font-weight="500" letter-spacing="2.4" fill="#0B2160" fill-opacity="0.5" text-anchor="end">TWIN BRIDGE TECHNOLOGIES</text>
+  <path d="M60 562H420" stroke="#0B2160" stroke-opacity=".16" stroke-width="1"/>
+  <text x="60" y="551" font-family="'JetBrains Mono','Courier New',monospace" font-size="9.6" font-weight="500" letter-spacing="2.4" fill="#1846C7" fill-opacity="0.95" text-anchor="start">INDUSTRY / SMALL &amp; MEDIUM-SIZED BUSINESSES</text>
+  <text x="740" y="551" font-family="'JetBrains Mono','Courier New',monospace" font-size="9.6" font-weight="500" letter-spacing="2.4" fill="#0B2160" fill-opacity="0.5" text-anchor="end">FIG. 13</text>
+  <text x="746" y="130" font-family="'Plus Jakarta Sans','Manrope',system-ui,sans-serif" font-size="128" fill="#0B2160" fill-opacity=".05" text-anchor="end">13</text>
+</g>
+</svg>

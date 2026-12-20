@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" fill="none" role="img" aria-labelledby="t d">
+<title id="t">Advertising solutions plate</title>
+<desc id="d">A billboard stands on two legs with a headline area and an ember disc, overlaid by a targeting reticle and a small performance bar chart.</desc>
+<defs>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" stroke="#0B2160" stroke-opacity=".055" stroke-width="1"/>
+  </pattern>
+  <radialGradient id="disc" cx="50%" cy="48%" r="52%">
+    <stop offset="0%" stop-color="#2563FF" stop-opacity=".30"/>
+    <stop offset="62%" stop-color="#2563FF" stop-opacity=".07"/>
+    <stop offset="100%" stop-color="#2563FF" stop-opacity="0"/>
+  </radialGradient>
+  <ellipse id="shadow-proxy" cx="0" cy="0" rx="1" ry="1"/>
+  <marker id="ah" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0 0L10 5L0 10z" fill="#0B2160"/>
+  </marker>
+  <marker id="ah-ember" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0 0L10 5L0 10z" fill="#2563FF"/>
+  </marker>
+  <marker id="ah-paper" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0 0L10 5L0 10z" fill="#E9F0FF"/>
+  </marker>
+</defs>
+<rect width="800" height="600" fill="#FFFFFF"/>
+<rect width="800" height="600" fill="url(#grid)"/>
+<circle cx="400" cy="298" r="236" fill="url(#disc)"/>
+<ellipse cx="400" cy="512" rx="212" ry="15" fill="#0B2160" fill-opacity=".07"/>
+
+<!-- billboard -->
+<rect x="262" y="190" width="300" height="176" rx="22" fill="#0B2160" fill-opacity=".14"/>
+<rect x="254" y="180" width="300" height="176" rx="22" fill="#0B2160" stroke="#0B2160" stroke-width="2" />
+<circle cx="330" cy="262" r="60" stroke="#6EA8FF" stroke-opacity=".35" stroke-width="1.6" stroke-dasharray="3 7"/>
+<circle cx="330" cy="262" r="43" fill="#2563FF"/>
+<circle cx="330" cy="262" r="22" fill="none" stroke="#0B2160" stroke-width="5"/>
+<circle cx="330" cy="262" r="7" fill="#0B2160"/>
+<rect x="400" y="212" width="126" height="13" rx="6.5" fill="#E9F0FF"/>
+<rect x="400" y="235" width="92" height="13" rx="6.5" fill="#E9F0FF" fill-opacity=".55"/>
+<rect x="400" y="262" width="56" height="12" rx="6" fill="#2563FF"/>
+<text x="400" y="304" font-family="'JetBrains Mono','Courier New',monospace" font-size="8.4" font-weight="500" letter-spacing="1.9" fill="#E9F0FF" fill-opacity="0.62" text-anchor="start">PROMOTIONAL MESSAGE</text>
+<path d="M322 356V432M486 356V432" stroke="#0B2160" stroke-width="5" stroke-linecap="round"/>
+<path d="M282 434H526" stroke="#0B2160" stroke-width="5" stroke-linecap="round"/>
+
+<!-- targeting reticle -->
+<circle cx="248" cy="344" r="44" stroke="#FFFFFF" stroke-width="9"/>
+<circle cx="248" cy="344" r="44" stroke="#2563FF" stroke-width="3"/>
+<g stroke="#2563FF" stroke-width="3" stroke-linecap="round">
+  <path d="M248 280V304M248 384V408M184 344H208M288 344H312"/>
+</g>
+<circle cx="248" cy="344" r="6" fill="#2563FF"/>
+<path d="M248 322v10M248 356v10M226 344h10M260 344h10" stroke="#0B2160" stroke-width="2" stroke-linecap="round"/>
+
+<!-- small ad unit -->
+<g transform="rotate(-8 208 190)">
+  <rect x="146" y="156" width="140" height="82" rx="16" fill="#0B2160" fill-opacity=".1"/>
+  <rect x="140" y="148" width="140" height="84" rx="16" fill="#FFFFFF" stroke="#0B2160" stroke-width="2" />
+  <circle cx="166" cy="178" r="11" fill="#2563FF"/>
+  <rect x="184" y="166" width="74" height="6" rx="3.0" fill="#0B2160" fill-opacity="0.47"/><rect x="184" y="179" width="46" height="6" rx="3.0" fill="#0B2160" fill-opacity="0.22"/>
+  <g><rect x="154" y="196" width="73" height="21" rx="10.5" fill="#FFFFFF" stroke="#0B2160" stroke-width="1.2"/><text x="190.52" y="209.38" font-family="'JetBrains Mono','Courier New',monospace" font-size="8" font-weight="500" letter-spacing="1.6" fill="#0B2160" fill-opacity="0.92" text-anchor="middle">AD UNIT</text></g>
+</g>
+
+<!-- performance card -->
+<rect x="518" y="400" width="190" height="96" rx="18" fill="#0B2160" fill-opacity=".1"/>
+<rect x="512" y="392" width="190" height="96" rx="18" fill="#FFFFFF" stroke="#0B2160" stroke-width="2" />
+<rect x="534" y="446" width="14" height="20" rx="4" fill="#9AD8FF" fill-opacity="1"/><rect x="556" y="432" width="14" height="34" rx="4" fill="#0B2160" fill-opacity="0.3"/><rect x="578" y="440" width="14" height="26" rx="4" fill="#0B2160" fill-opacity="0.18"/><rect x="600" y="422" width="14" height="44" rx="4" fill="#2563FF" fill-opacity="1"/><rect x="622" y="430" width="14" height="36" rx="4" fill="#0B2160" fill-opacity="0.18"/><rect x="644" y="408" width="14" height="58" rx="4" fill="#0B2160" fill-opacity="0.3"/><rect x="666" y="396" width="14" height="70" rx="4" fill="#2563FF" fill-opacity="1"/>
+<path d="M530 466H684" stroke="#0B2160" stroke-opacity=".35" stroke-width="1.6" stroke-linecap="round"/>
+<text x="530" y="412" font-family="'JetBrains Mono','Courier New',monospace" font-size="8.6" font-weight="500" letter-spacing="1.9" fill="#0B2160" fill-opacity="0.55" text-anchor="start">PERFORMANCE</text>
+
+<!-- trend arrow -->
+<path d="M558 172C612 126 664 146 672 214" stroke="#2563FF" stroke-width="2.8" stroke-dasharray="3 8" stroke-linecap="round" marker-end="url(#ah-ember)"/>
+
+<g><rect x="140" y="446" width="157" height="27" rx="13.5" fill="#FFFFFF" stroke="#0B2160" stroke-width="1.5"/><text x="218.586" y="462.884" font-family="'JetBrains Mono','Courier New',monospace" font-size="9.4" font-weight="500" letter-spacing="1.7" fill="#0B2160" fill-opacity="0.92" text-anchor="middle">CAMPAIGN PLANNING</text></g>
+<g><rect x="140" y="486" width="165" height="27" rx="13.5" fill="#0B2160" stroke="#0B2160" stroke-width="1.5"/><text x="222.44400000000002" y="502.884" font-family="'JetBrains Mono','Courier New',monospace" font-size="9.4" font-weight="500" letter-spacing="1.7" fill="#E9F0FF" fill-opacity="0.92" text-anchor="middle">AUDIENCE TARGETING</text></g>
+
+<path d="M132 268v18M123 277h18" stroke="#0B2160" stroke-width="2.4" stroke-linecap="round" stroke-opacity=".6"/>
+<circle cx="700" cy="300" r="5" fill="#9AD8FF"/>
+
+<g>
+  <path d="M26 44V26H44M756 26H774V44M26 556V574H44M774 556V574H756" stroke="#0B2160" stroke-opacity=".38" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="60" y="39" font-family="'JetBrains Mono','Courier New',monospace" font-size="10" font-weight="500" letter-spacing="2.4" fill="#0B2160" fill-opacity="0.5" text-anchor="start">TBT / PLATE 03</text>
+  <text x="740" y="39" font-family="'JetBrains Mono','Courier New',monospace" font-size="10" font-weight="500" letter-spacing="2.4" fill="#0B2160" fill-opacity="0.5" text-anchor="end">TWIN BRIDGE TECHNOLOGIES</text>
+  <path d="M60 562H420" stroke="#0B2160" stroke-opacity=".16" stroke-width="1"/>
+  <text x="60" y="551" font-family="'JetBrains Mono','Courier New',monospace" font-size="9.6" font-weight="500" letter-spacing="2.4" fill="#1846C7" fill-opacity="0.95" text-anchor="start">SERVICE / ADVERTISING SOLUTIONS</text>
+  <text x="740" y="551" font-family="'JetBrains Mono','Courier New',monospace" font-size="9.6" font-weight="500" letter-spacing="2.4" fill="#0B2160" fill-opacity="0.5" text-anchor="end">FIG. 03</text>
+  <text x="746" y="130" font-family="'Plus Jakarta Sans','Manrope',system-ui,sans-serif" font-size="128" fill="#0B2160" fill-opacity=".05" text-anchor="end">03</text>
+</g>
+</svg>
